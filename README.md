@@ -1,10 +1,18 @@
 # Mohamed Elmorshedy
 
-I'm a junior web developer in Cairo with a degree in Business Information Systems. I'm looking for a fully remote role in development, technical support or software implementation. Most of what's below is live, so you can try it. I came to this from client accounts and marketing, which is where I learned to turn what a client says into something a team can build.
+I'm a junior web developer and AI agent builder in Cairo with a degree in Business Information Systems. I'm looking for a fully remote role in development, technical support or software implementation. Most of what's below is live, so you can try it. I came to this from client accounts and marketing, which is where I learned to turn what a client says into something a team can build.
 
 My portfolio site has the projects and how I work in one place: [go.mosalah-77.workers.dev/portfolio](https://go.mosalah-77.workers.dev/portfolio)
 
 ## Projects
+
+### Sleep Majestic mattress fitter
+
+An AI agent that asks six questions by text or voice, matches you to one of the store's mattresses and books a demo fitting. Best in Mattress & Sleep at Agent Games, a 72-hour hackathon run by Agentplace.
+
+**[Try the live agent](https://bz8t5r8ywuzj.run.agentplace.io)**
+
+Built on Agentplace with a custom HTML, CSS and JavaScript interface. It reads open times from a calendar, emails a confirmation and adds the lead to a sheet. It's a concept build and isn't affiliated with the store.
 
 ### Samepage
 
@@ -50,7 +58,7 @@ React, TypeScript and the Motion library, built to static pages and served by a 
 
 ## How I work
 
-I plan each project, make the design and technical decisions, and test everything myself before it goes out. I work with AI coding tools like Claude Code and Codex, and each project's README explains exactly how it was made.
+I plan each project, make the design and technical decisions, and test everything myself before it goes out. I work with various coding tools, including AI, and each project's README explains exactly how it was made.
 
 Earlier I managed a client account and led its team at BPOHive, worked on campaign and interface concepts at Gamyverse, and handled B2B messaging at Halvern, which I co-founded.
 
