@@ -60,7 +60,7 @@ React, TypeScript and the Motion library, built to static pages and served by a 
 
 I plan each project, make the design and technical decisions, and test everything myself before it goes out. I work with various coding tools, including AI, and each project's README explains exactly how it was made.
 
-Earlier I managed a client account and led its team at BPOHive and worked on campaign and interface concepts at Gamyverse. I co-founded Halvern, a web studio now on pause, where I handle the B2B messaging.
+Earlier I managed a client account and led its team at BPOHive and worked on campaign and interface concepts at Gamyverse. I co-founded Halvern, a web studio now on pause, where I run half of the business, the technical side included, and build its websites.
 
 ## Contact
 
