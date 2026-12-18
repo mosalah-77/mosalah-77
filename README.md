@@ -1,6 +1,6 @@
 # Mohamed Elmorshedy
 
-Junior AI builder and web developer in Cairo, with a degree in Business Information Systems. I build agents, automations and web apps, and most of them are live below, so you can try them.
+AI builder and web developer in Cairo, with a degree in Business Information Systems. I build agents, automations and web apps, and most of them are live below, so you can try them.
 
 Looking for a fully remote role in AI and automation, web development or software implementation. [Portfolio](https://go.mosalah-77.workers.dev/portfolio) · [LinkedIn](https://www.linkedin.com/in/mohamed-elmorshedy) · [Email](mailto:m.elmorshedy635@gmail.com)
 
